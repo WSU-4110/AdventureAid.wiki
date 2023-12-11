@@ -7,10 +7,10 @@ All members met in person on 10/30/23 to discuss what needs to be done for sprin
 **User Stories**
  
 **Tasks**
-* Hamzah: Create a navigation bar, create weather component, create search bar component
-* Iqra: Create a navigation bar 
-* Nish: create password functionality and connected to mongoDB server
-* Aayush: Implement custom APIs for weather, flight and travel advisory just like what we did with mongoDB.
-* Khushi: Work on Google Maps API and add functionalities to it. 
-* Dan: Work on connecting mongoDB server and add functionality to Google Maps API.
+* Hamzah: Work on budget page, adjust navigation bar
+* Iqra: Work on sign-in and sign-up page as well as UI
+* Nish: link signup to mongoDB database, connect signup backend to mongoDB and store data in server
+* Aayush: Implement hotel API and testing links
+* Khushi: Implement find place search to google maps, work on flight api prediction feature 
+* Dan: add map search bar, create vacation class 
 
