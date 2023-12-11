@@ -8,7 +8,8 @@ Things needs to Complete:
 2) Adding Google Maps Functionalities.
 3) Implementing Custom API like Flight API, Travel Advisory into backend.
 4) Finish Connecting MongoDB Server.
-5) Needs to implement API in Front-End
+5) Needs to implement API in Front-End.
+6) Work on Login and signup Functionalities.
 
 Things to Complete
 1) Work on Implementing API into Front End.
