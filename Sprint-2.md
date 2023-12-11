@@ -7,7 +7,8 @@ All members met in person on 10/30/23 to discuss what needs to be done for sprin
 **User Stories**
  
 **Tasks**
-* Hamzah / Iqra: Create a navigation bar 
+* Hamzah: Create a navigation bar, create weather component, create search bar component
+* Iqra: Create a navigation bar 
 * Nish: create password functionality and connected to mongoDB server
 * Aayush: Implement custom APIs for weather, flight and travel advisory just like what we did with mongoDB.
 * Khushi: Work on Google Maps API and add functionalities to it. 
