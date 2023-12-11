@@ -1,4 +1,4 @@
-Continue from Sprint 1:
+# Continue from Sprint 1:
 1) Work on creating function and implement hash password in database from Sprint 1.
 2) Work on Google Maps Api and custom API.
 3) Work on Creating Navigation bar.
