@@ -1,8 +1,8 @@
 # Sprint 2 Plan 
 
-**Sprint 1 Meeting Details (Meeting held on 09/25)**
+**Sprint 2 Meeting Details (Meeting held on 10/30)**
 
-All members met in person on 09/24/23 to discuss what needs to be done for sprint 1. We agreed that sprint 1 would focus on setting everything up and assigning tasks related to it. This would include making a mongoDB account, installing the necessary packages, create custom APIs and creating a .env file to locally store API keys.
+All members met in person on 10/30/23 to discuss what needs to be done for sprint 2. We agreed that sprint 1 would focus on setting everything up and assigning tasks related to it. This would include making a mongoDB account, installing the necessary packages, create custom APIs and creating a .env file to locally store API keys.
 
 **User Stories**
  
