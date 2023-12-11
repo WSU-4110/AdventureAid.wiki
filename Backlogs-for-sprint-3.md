@@ -7,5 +7,6 @@
 6) Created and implementing Vacation and calendar class.
 7) Add Routing to vacation cars and fix bugs.
 
-Task needs to continue
-Needs to Add more styling in components and user profile page.
+Task needs to continue:
+
+1) Needs to Add more styling in components and user profile page.
