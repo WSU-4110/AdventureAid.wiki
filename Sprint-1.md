@@ -7,9 +7,10 @@ All members met in person on 09/24/23 to discuss what needs to be done for sprin
 **User Stories**
  
 **Tasks**
-* Hamzah / Iqra: Create a navigation bar 
+* Hamzah / Iqra: Initialize project using Create React App
 * Nish: create password functionality and connected to mongoDB server
 * Aayush: Implement custom APIs for weather, flight and travel advisory just like what we did with mongoDB.
 * Khushi: Work on Google Maps API and add functionalities to it. 
 * Dan: Work on connecting mongoDB server and add functionality to Google Maps API.
+
 
