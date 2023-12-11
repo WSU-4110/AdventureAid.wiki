@@ -9,5 +9,7 @@ Tasks to complete
 6) Work with Google Maps API.
 
 ## Tasks to Continue:
-1) Google Maps API
+
+1) Needs to work on Custom API and Google Maps API
 2) Storing Hashed Password in MongoDB database.
+3) Work in progress for Nav Bar.
