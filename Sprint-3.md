@@ -1,15 +1,14 @@
 # Sprint 3 Plan 
 
-**Sprint 1 Meeting Details (Meeting held on 09/25)**
+**Sprint 3 Meeting Details (Meeting held on 11/27)**
 
-All members met in person on 09/24/23 to discuss what needs to be done for sprint 1. We agreed that sprint 1 would focus on setting everything up and assigning tasks related to it. This would include making a mongoDB account, installing the necessary packages, create custom APIs and creating a .env file to locally store API keys.
-
-**User Stories**
+All members met in person on 11/27/23 to discuss what needs to be done for sprint 1. We agreed that sprint 3 would focus on finalizing everything and make sure everything gets integrating.
  
 **Tasks**
-* Hamzah / Iqra: Create a navigation bar 
-* Nish: create password functionality and connected to mongoDB server
-* Aayush: Implement custom APIs for weather, flight and travel advisory just like what we did with mongoDB.
-* Khushi: Work on Google Maps API and add functionalities to it. 
-* Dan: Work on connecting mongoDB server and add functionality to Google Maps API.
+* Hamzah: Make budget plan functional, added functionality to blog, added frontend component for hotel api
+* Iqra: Add styling for flight and hotel. Add FAQ page
+* Nish: create user deletion from database, add frontend component for hotel API
+* Aayush: Add frontend components for all APIs implemented, add hotel ratings feature 
+* Khushi: Work on fetching local attractions and connecting to google maps. Create testing links for it. Work on hotel autocomplete for hotel api.
+* Dan: Work on vacation class, add routing to vacation class, add calendar cards
 
